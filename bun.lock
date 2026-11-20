@@ -76,6 +76,18 @@
         "vitest": "^5.1.1",
       },
     },
+    "apps/worker": {
+      "name": "@stackling/worker",
+      "dependencies": {
+        "@stackling/db": "workspace:*",
+        "@stackling/shared": "workspace:*",
+        "bullmq": "^6.7.8",
+        "ioredis": "^6.0.0",
+      },
+      "devDependencies": {
+        "@types/bun": "latest",
+      },
+    },
     "packages/db": {
       "name": "@stackling/db",
       "dependencies": {
@@ -585,6 +597,8 @@
     "@stackling/shared": ["@stackling/shared@workspace:packages/shared"],
 
     "@stackling/web": ["@stackling/web@workspace:apps/web"],
+
+    "@stackling/worker": ["@stackling/worker@workspace:apps/worker"],
 
     "@tailwindcss/node": ["@tailwindcss/node@4.3.5", "", { "dependencies": { "@jridgewell/remapping": "^2.3.5", "enhanced-resolve": "^5.24.5", "jiti": "^2.7.0", "lightningcss": "1.33.0", "magic-string": "^1.1.0", "source-map-js": "^1.2.1", "tailwindcss": "4.3.5" } }, "sha512-yT53FzV4ke0cr/BguDxhWMpm5MJu1O2muzk+tKw6lKHjODAsYArBbWwFbJiaksfzFv1tpkO9QHGzmfs1hJT66g=="],
 
