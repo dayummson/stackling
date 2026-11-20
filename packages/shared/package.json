@@ -1,0 +1,10 @@
+{
+  "name": "@stackling/shared",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "zod": "latest"
+  }
+}

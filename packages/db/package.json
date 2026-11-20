@@ -1,0 +1,10 @@
+{
+  "name": "@stackling/db",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "zod": "latest"
+  }
+}
